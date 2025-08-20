@@ -1,0 +1,16 @@
+# 阿里云访问凭证
+ALIYUN_ACCESS_KEY_ID=your_access_key_id_here
+ALIYUN_ACCESS_KEY_SECRET=your_access_key_secret_here
+
+# 百炼平台配置
+BAILIAN_ENDPOINT=https://bailian.cn-hangzhou.aliyuncs.com
+BAILIAN_API_VERSION=2024-01-01
+
+# 模型配置
+MODEL_NAME=qwen-turbo
+MODEL_VERSION=1.0.0
+
+# 推理参数
+MAX_TOKENS=2048
+TEMPERATURE=0.7
+TOP_P=0.9
